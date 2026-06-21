@@ -229,7 +229,7 @@ sudo crontab -u root -l
 
 | Name | GitHub |
 |------|--------|
-| Your Name | [@Maxou911](https://github.com/Maxou911) |
+| Your Name | [@maxalwis](https://github.com/maxalwis) |
 
 ---
 
