@@ -227,12 +227,6 @@ sudo crontab -u root -l
 
 ## 👤 Author
 
-| Name | GitHub |
-|------|--------|
-| Your Name | [@maxalwis](https://github.com/maxalwis) |
-
----
-
-## 📝 License
-
-This project is part of the 42 School curriculum and is for educational purposes only.
+| GitHub |
+|--------|
+| [@maxalwis](https://github.com/maxalwis) |
